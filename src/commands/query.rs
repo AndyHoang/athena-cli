@@ -332,5 +332,5 @@ async fn get_query_results(client: &Client, query_execution_id: &str) -> Result<
         .collect();
 
     // Convert Series to Columns and create DataFrame
-    Ok(DataFrame::new(series)?)
+    Ok(DataFrame::new_infer_height(series)?)
 }

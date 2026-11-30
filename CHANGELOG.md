@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.3] - 2026-11-30
+### Changed
+- Updated dependencies: polars 0.55, sqlparser 0.64, aws-sdk-athena 1.94, aws-sdk-s3 1.112, tabled 0.22, toml 1.0, dirs 7.0, dialoguer 0.12, console 0.16
+- Building from source now requires Rust 1.95 or newer (required by polars 0.55)
+
+### Fixed
+- Fixed build against polars 0.55 by using the new DataFrame constructor in query and inspect commands
+
+### Security
+- Picked up security fixes in aws-sdk-athena and aws-sdk-s3
+
 ## [0.3.2] - 2025-10-13
 ### Added
 - Display total row count for successful queries in inspect command using GetQueryRuntimeStatistics API

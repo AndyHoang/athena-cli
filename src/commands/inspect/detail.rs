@@ -184,7 +184,7 @@ pub async fn detail(ctx: &Context, args: &InspectArgs) -> Result<()> {
                                             })
                                             .collect();
 
-                                        match DataFrame::new(series) {
+                                        match DataFrame::new_infer_height(series) {
                                             Ok(df) => println!("{}", df),
                                             Err(e) => println!("Error creating DataFrame: {}", e),
                                         }
